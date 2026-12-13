@@ -179,7 +179,7 @@ const categories = [
     label: "ค่าสอน",
     group: "ค่าตอบแทน",
     fields: [
-      { type: "radio", name: "teachingType", label: "ประเภทค่าสอน", options: ["เกินภาระงานสอน ป.ตรี", "เกินภาระงานสอน ป.โท", "ค่าตอบแทนหลักสูตร Inter"], required: true },
+      { type: "radio", name: "teachingType", label: "ประเภทค่าสอน", options: ["ระดับ ป.ตรี", "ระดับ ป.โท", "เกินภาระงานสอน ป.ตรี", "เกินภาระงานสอน ป.โท", "ค่าตอบแทนหลักสูตร Inter"], required: true },
       { type: "text", name: "semester", label: "ภาคการศึกษา/ปีการศึกษา", required: true },
       { type: "number", name: "hours", label: "จำนวนชั่วโมง", min: "0", step: "0.5", required: true },
       { type: "money", name: "amount", label: "จำนวนเงิน", required: true }
